@@ -1,2 +1,7 @@
-# Project exclude paths
-/venv/
+venv/
+.venv/
+.idea/
+__pycache__/
+*.pyc
+dataset/
+kaggle.json
